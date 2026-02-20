@@ -46,7 +46,7 @@
     },
     "devDependencies": {
         "@vendure/common": "3.3.2",
-        "@vendure/core": "3.3.2",
+        "@vendure/core": "3.5.3",
         "typescript": "5.8.2"
     }
 }
