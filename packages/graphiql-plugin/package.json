@@ -34,7 +34,7 @@
         "@types/react": "^19.0.0",
         "@types/react-dom": "^19.0.0",
         "@vendure/common": "3.3.2",
-        "@vendure/core": "3.3.2",
+        "@vendure/core": "3.5.3",
         "@vitejs/plugin-react": "^4.4.1",
         "graphiql": "^4.0.2",
         "react": "^19.0.0",

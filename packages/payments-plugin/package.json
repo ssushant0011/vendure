@@ -51,7 +51,7 @@
         "@types/braintree": "^3.3.11",
         "@types/localtunnel": "2.0.4",
         "@vendure/common": "3.3.2",
-        "@vendure/core": "3.3.2",
+        "@vendure/core": "3.5.3",
         "@vendure/testing": "3.3.2",
         "braintree": "^3.22.0",
         "localtunnel": "2.0.2",
