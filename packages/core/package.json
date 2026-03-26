@@ -40,7 +40,7 @@
         "cli/**/*"
     ],
     "dependencies": {
-        "@apollo/server": "^4.11.3",
+        "@apollo/server": "^5.5.0",
         "@graphql-tools/stitch": "^9.4.5",
         "@nestjs/apollo": "~13.0.4",
         "@nestjs/common": "~11.0.12",
