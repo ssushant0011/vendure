@@ -27,6 +27,6 @@
     "devDependencies": {
         "@sentry/node": "^7.106.1",
         "@vendure/common": "3.3.2",
-        "@vendure/core": "3.3.2"
+        "@vendure/core": "3.5.3"
     }
 }
