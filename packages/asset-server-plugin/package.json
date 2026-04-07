@@ -31,14 +31,14 @@
         "@types/fs-extra": "^11.0.4",
         "@types/node-fetch": "^2.6.11",
         "@vendure/common": "3.3.2",
-        "@vendure/core": "3.3.2",
+        "@vendure/core": "3.5.3",
         "express": "^5.1.0",
         "node-fetch": "^2.7.0",
         "rimraf": "^5.0.5",
         "typescript": "5.8.2"
     },
     "dependencies": {
-        "file-type": "^19.0.0",
+        "file-type": "^22.0.0",
         "fs-extra": "^11.2.0",
         "sharp": "~0.33.5"
     }
